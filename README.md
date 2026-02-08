@@ -11,13 +11,6 @@ A Windows desktop tool that automatically detects and corrects the pixel grid of
 - **Before / After preview** — side-by-side panels with nearest-neighbor zoom, pan, and checkerboard transparency.
 - **Drag & drop** — drop an image file directly onto the window to load it.
 
-## Screenshot
-
-> *Add a screenshot here* — drop a PNG into the repo and update the path:
->
-> ```
-> ![screenshot](screenshot.png)
-> ```
 
 ## Requirements
 
